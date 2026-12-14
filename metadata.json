@@ -1,0 +1,6 @@
+{
+  "name": "APROVA — Material Didático e Aulas Explicativas",
+  "description": "Plataforma educacional com apostilas esquematizadas, mapas mentais e aulas explicativas focadas em aprovação no ENEM, Medicina e vestibulares.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
