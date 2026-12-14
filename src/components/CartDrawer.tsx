@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { X, Plus, Minus, Trash2, CheckCircle2, Lock, Tag } from 'lucide-react';
-import { ProductItem } from '../data/catalog';
+import { ProductItem } from '@/src/data/catalog.ts';
 
 export interface CartEntry {
   product: ProductItem;

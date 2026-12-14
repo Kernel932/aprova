@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Search, Eye, Check, ShoppingBag, BookOpen } from 'lucide-react';
-import { PRODUCTS, ProductCategory, ProductItem } from '../data/catalog';
+import { PRODUCTS, ProductCategory, ProductItem } from '@/src/data/catalog.ts';
 
 interface CatalogSectionProps {
   onSelectProduct: (product: ProductItem) => void;

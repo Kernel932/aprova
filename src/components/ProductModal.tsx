@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { X, ShoppingBag, CheckCircle2, FileText, PlayCircle } from 'lucide-react';
-import { ProductItem } from '../data/catalog';
+import { ProductItem } from '@/src/data/catalog.ts';
 
 interface ProductModalProps {
   product: ProductItem | null;

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { FAQ_ITEMS, TESTIMONIALS } from '../data/catalog';
+import { FAQ_ITEMS, TESTIMONIALS } from '@/src/data/catalog.ts';
 
 export const ProofAndFaq: React.FC = () => {
   const [openFaqId, setOpenFaqId] = useState<string | null>(FAQ_ITEMS[0].id);

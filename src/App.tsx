@@ -4,15 +4,15 @@
  */
 
 import React, { useEffect, useState } from 'react';
-import { Header } from './components/Header';
-import { Hero } from './components/Hero';
-import { CatalogSection } from './components/CatalogSection';
-import { MethodologyPreview } from './components/MethodologyPreview';
-import { ProofAndFaq } from './components/ProofAndFaq';
-import { Footer } from './components/Footer';
-import { ProductModal } from './components/ProductModal';
-import { CartDrawer, CartEntry } from './components/CartDrawer';
-import { PRODUCTS, ProductItem } from './data/catalog';
+import { Header } from '@/src/components/Header.tsx';
+import { Hero } from '@/src/components/Hero.tsx';
+import { CatalogSection } from '@/src/components/CatalogSection.tsx';
+import { MethodologyPreview } from '@/src/components/MethodologyPreview.tsx';
+import { ProofAndFaq } from '@/src/components/ProofAndFaq.tsx';
+import { Footer } from '@/src/components/Footer.tsx';
+import { ProductModal } from '@/src/components/ProductModal.tsx';
+import { CartDrawer, CartEntry } from '@/src/components/CartDrawer.tsx';
+import { PRODUCTS, ProductItem } from '@/src/data/catalog.ts';
 import { CheckCircle2 } from 'lucide-react';
 
 const CART_STORAGE_KEY = 'aprova_cart_v1';
