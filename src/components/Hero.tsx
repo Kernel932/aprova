@@ -84,7 +84,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreCatalog, onExploreMethodolo
             <div className="relative w-full rounded-2xl overflow-hidden border border-[#D9D3CC]/20 bg-[#2B1C33] min-h-[340px] sm:min-h-[420px] lg:min-h-full">
               {!imgError ? (
                 <img
-                  src="/src/assets/images/hero_aprovado_vestibular_1797258124812.jpg"
+                  src="/images/hero_aprovado_vestibular_1797258124812.jpg"
                   alt="Estudante adolescente de uniforme escolar e cabeça raspada comemorando aprovação no vestibular com um grande sorriso"
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}

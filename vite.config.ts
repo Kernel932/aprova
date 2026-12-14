@@ -6,7 +6,6 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/aprova/',	
     plugins: [
       react(),
       tailwindcss(),
@@ -25,6 +24,21 @@ export default defineConfig(() => {
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          }
+        },
+      },
+      {
+        name: 'copy-root-images',
+        apply: 'build',
+        closeBundle(error?: Error): void {
+          if (error) {
+            return;
+          }
+          const distDir = path.resolve(__dirname, 'dist');
+          const rootImages = path.resolve(__dirname, 'images');
+          const distImages = path.resolve(distDir, 'images');
+          if (fs.existsSync(distDir) && fs.existsSync(rootImages)) {
+            fs.cpSync(rootImages, distImages, {recursive: true, force: true});
           }
         },
       },
