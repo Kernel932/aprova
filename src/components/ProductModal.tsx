@@ -50,7 +50,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
         {/* Top bar */}
         <div className="sticky top-0 z-10 bg-[#D9D3CC] border-b border-[#2B1C33]/15 px-6 py-4 flex items-center justify-between gap-4">
           <div className="text-xs font-medium text-[#2B1C33]/75">
-            <span className="font-bold text-[#2B1C33] underline decoration-[#FF8C12] decoration-2 underline-offset-4">
+            <span className="font-bold uppercase tracking-wider text-[#2B1C33] underline decoration-[#FF8C12] decoration-2 underline-offset-4">
               {product.categoryLabel}
             </span>
             <span aria-hidden="true"> · </span>
@@ -80,7 +80,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
               ) : (
                 <div className="w-full h-full bg-[#2B1C33] text-[#D9D3CC] p-5 flex flex-col justify-between">
                   <span className="font-mono text-xs text-[#FF8C12]">APROVA · 2026</span>
-                  <span className="font-display font-bold text-base leading-snug text-[#D9D3CC]">
+                  <span className="font-display font-extrabold uppercase text-base leading-snug text-[#D9D3CC]">
                     {product.title}
                   </span>
                   <span className="text-xs text-[#D9D3CC]/80">{product.formatSummary}</span>
@@ -91,7 +91,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
             <div className="md:col-span-7">
               <h2
                 id="product-modal-title"
-                className="font-display text-2xl sm:text-3xl font-bold text-[#2B1C33] leading-tight mb-2"
+                className="font-display text-2xl sm:text-3xl font-extrabold uppercase text-[#2B1C33] leading-tight mb-2"
               >
                 {product.title}
               </h2>
@@ -141,7 +141,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
 
           {/* Syllabus / Modules */}
           <div className="pt-4 border-t border-[#2B1C33]/15">
-            <h3 className="font-display text-lg font-bold text-[#2B1C33] mb-3">
+            <h3 className="font-display text-lg font-bold uppercase text-[#2B1C33] mb-3">
               Conteúdo programático incluído
             </h3>
             <div className="grid grid-cols-1 gap-3">
@@ -165,7 +165,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
 
           {/* Sample Excerpt */}
           <div className="bg-[#2B1C33] text-[#D9D3CC] rounded-xl p-5">
-            <p className="text-xs font-semibold text-[#FF8C12] mb-1">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#FF8C12] mb-1">
               {product.sampleExcerpt.heading}
             </p>
             <p className="text-sm text-[#D9D3CC]/90 leading-relaxed mb-2">

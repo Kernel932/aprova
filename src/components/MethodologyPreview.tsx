@@ -4,21 +4,21 @@ export const MethodologyPreview: React.FC = () => {
   const pillars = [
     {
       num: '01.',
-      title: 'Apostila Esquematizada',
+      title: 'Briefing Tático (Apostila)',
       description:
-        'Resumos de 4 a 6 páginas com diagramas para chegar na aula sabendo o essencial.',
+        'Resumos esquematizados de 4 a 6 páginas com diagramas para dominar a base antes da aula.',
     },
     {
       num: '02.',
-      title: 'Videoaulas Sem Enrolação',
+      title: 'Aulas Explicativas por Fase',
       description:
-        'Explicações objetivas de 15 a 22 minutos focadas na lógica e resolução na lousa.',
+        'Videoaulas objetivas de 15 a 22 minutos focadas na lógica e resolução na lousa.',
     },
     {
       num: '03.',
-      title: 'Fixação por Questões',
+      title: 'Desafios, XP e Simulados',
       description:
-        'Listas graduadas por dificuldade com comentário linha a linha de cada alternativa.',
+        'Listas graduadas por nível com metas de pontuação, ranking e comentário linha a linha.',
     },
   ];
 
@@ -28,14 +28,14 @@ export const MethodologyPreview: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left (5 cols): Asymmetric editorial headline */}
           <div className="lg:col-span-5">
-            <p className="text-xs font-semibold text-[#FF8C12] mb-3">
-              Como o método funciona
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#FF8C12] mb-3">
+              Como a trilha funciona
             </p>
-            <h2 className="font-display text-3xl sm:text-5xl font-bold text-[#D9D3CC] leading-[1.06] tracking-[-0.02em] text-balance mb-5">
-              Menos horas passivas, mais acertos reais
+            <h2 className="font-display text-3xl sm:text-5xl font-extrabold uppercase text-[#D9D3CC] leading-[1.02] tracking-[-0.01em] text-balance mb-5">
+              Menos horas passivas, mais acertos por fase
             </h2>
             <p className="text-xs sm:text-sm text-[#D9D3CC]/75 leading-relaxed max-w-sm">
-              Um ciclo único que integra leitura enxuta, aula objetiva e prática imediata.
+              Um ciclo único por missões semanais que integra leitura enxuta, aula objetiva e prática imediata.
             </p>
           </div>
 
@@ -43,7 +43,7 @@ export const MethodologyPreview: React.FC = () => {
           <div className="lg:col-span-6 lg:col-start-7 divide-y divide-[#D9D3CC]/15 border-t border-b border-[#D9D3CC]/15">
             {pillars.map((pillar) => (
               <div key={pillar.num} className="py-6">
-                <h3 className="font-display text-xl sm:text-2xl font-bold text-[#D9D3CC] mb-2">
+                <h3 className="font-display text-xl sm:text-2xl font-bold uppercase tracking-tight text-[#D9D3CC] mb-2">
                   <span className="text-[#FF8C12] font-mono text-base mr-3">{pillar.num}</span>
                   {pillar.title}
                 </h3>

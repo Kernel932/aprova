@@ -119,7 +119,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
       >
         {/* Header */}
         <div className="px-6 py-4 border-b border-[#2B1C33]/15 flex items-center justify-between">
-          <h2 className="font-display text-lg font-bold text-[#2B1C33]">
+          <h2 className="font-display text-xl font-extrabold uppercase text-[#2B1C33]">
             {step === 'cart'
               ? 'Sua Sacola'
               : step === 'checkout'
@@ -144,7 +144,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 <CheckCircle2 className="w-8 h-8 text-[#2B1C33] shrink-0" aria-hidden="true" />
                 <div>
                   <p className="text-xs font-mono font-semibold">Pedido #{orderId}</p>
-                  <h3 className="font-display text-xl font-bold text-[#2B1C33]">
+                  <h3 className="font-display text-xl font-bold uppercase text-[#2B1C33]">
                     Acesso liberado com sucesso
                   </h3>
                 </div>
@@ -184,7 +184,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
             </div>
           ) : items.length === 0 ? (
             <div className="py-16 text-center">
-              <p className="font-display text-lg font-bold text-[#2B1C33] mb-2">
+              <p className="font-display text-xl font-bold uppercase text-[#2B1C33] mb-2">
                 Sua sacola está vazia
               </p>
               <p className="text-sm text-[#2B1C33]/75 mb-6">
@@ -208,7 +208,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                     <li key={product.id} className="py-4 first:pt-0">
                       <div className="flex items-start justify-between gap-3">
                         <div>
-                          <p className="text-xs text-[#2B1C33]/70 font-semibold">
+                          <p className="text-xs text-[#2B1C33]/70 font-bold uppercase tracking-wider">
                             {product.categoryLabel}
                           </p>
                           <h3 className="font-display text-base font-bold text-[#2B1C33]">
@@ -269,7 +269,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   <button
                     type="button"
                     onClick={() => setPaymentMethod('pix')}
-                    className={`py-2.5 px-3 text-xs font-semibold rounded-lg border transition-colors cursor-pointer ${
+                    className={`py-2.5 px-3 text-xs font-bold rounded-lg border transition-colors cursor-pointer ${
                       paymentMethod === 'pix'
                         ? 'bg-[#2B1C33] text-[#FF8C12] border-[#2B1C33]'
                         : 'bg-[#D9D3CC] text-[#2B1C33] border-[#2B1C33]/25'
@@ -280,7 +280,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   <button
                     type="button"
                     onClick={() => setPaymentMethod('card')}
-                    className={`py-2.5 px-3 text-xs font-semibold rounded-lg border transition-colors cursor-pointer ${
+                    className={`py-2.5 px-3 text-xs font-bold rounded-lg border transition-colors cursor-pointer ${
                       paymentMethod === 'card'
                         ? 'bg-[#2B1C33] text-[#FF8C12] border-[#2B1C33]'
                         : 'bg-[#D9D3CC] text-[#2B1C33] border-[#2B1C33]/25'
@@ -327,7 +327,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
           ) : (
             <form id="checkout-form" onSubmit={handleCheckoutSubmit} className="space-y-4">
               <p className="text-xs text-[#2B1C33]/80 leading-relaxed">
-                Preencha seus dados para receber imediatamente o acesso às videoaulas e o download das apostilas.
+                Preencha seus dados para receber imediatamente o acesso às videoaulas, trilhas gamificadas e o download das apostilas.
               </p>
 
               <div>

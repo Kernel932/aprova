@@ -58,8 +58,9 @@ export const PRODUCTS: ProductItem[] = [
       'Coleção integral com 12 apostilas esquematizadas, 380 horas de videoaulas explicativas e banco com 4.500 questões comentadas.',
     fullDescription:
       'A preparação mais completa da APROVA. Reúne todo o conteúdo do Ensino Médio organizado em apostilas digitais prontas para impressão, videoaulas gravadas passo a passo sem enrolação e cadernos de exercícios divididos por nível de dificuldade.',
-    imageUrl: './images/product_combo_total_1797255917035.jpg',
-    imageAlt: 'Kit de apostilas impressas APROVA junto a notebook com portal de videoaulas',
+    imageUrl: './images/estudante_meditando_livros_1962x1462.png',
+    imageAlt:
+      'Ilustração de estudante meditando cercado por livros flutuantes sob céu ao pôr do sol',
     formatSummary: '12 apostilas PDF · 380h de aulas',
     workloadLabel: 'Acesso por 12 meses + atualizações',
     pricePix: 297,
@@ -98,8 +99,9 @@ export const PRODUCTS: ProductItem[] = [
       'Resumos visuais em alta definição, quadros comparativos e 240 mapas mentais prontos para revisar qualquer matéria em 15 minutos.',
     fullDescription:
       'Material didático desenvolvido para acelerar a leitura e evitar páginas intermináveis de texto corrido. Cada capítulo combina teoria objetiva, diagramas de fluxo, alertas de pegadinhas recorrentes e mapas mentais coloridos.',
-    imageUrl: './images/product_apostilas_mapas_1797255916935.jpg',
-    imageAlt: 'Apostilas abertas exibindo mapas mentais e resumos visuais de biologia e ecologia',
+    imageUrl: './images/jovem_maga_biblioteca_1962x1462.png',
+    imageAlt:
+      'Ilustração de jovem maga sorridente segurando livro de estudos em biblioteca iluminada',
     formatSummary: '840 páginas PDF · 240 mapas',
     workloadLabel: 'Download imediato e vitalício',
     pricePix: 147,
@@ -138,8 +140,9 @@ export const PRODUCTS: ProductItem[] = [
       'Aulas explicativas do zero ao avançado com foco em interpretação de enunciados, gráficos e ganho de velocidade na prova.',
     fullDescription:
       'Projetado para destravar Matemática, Física e Química de quem sente dificuldade na base. Cada aula tem duração média de 18 minutos e termina com a resolução comentada de questões reais na lousa digital.',
-    imageUrl: './images/product_matematica_aulas_1797255917995.jpg',
-    imageAlt: 'Tablet sobre suporte exibindo gráficos geométricos e equações ao lado de caderno quadriculado',
+    imageUrl: './images/exatas.png',
+    imageAlt:
+      'Dois estudantes com cadernos e fones de ouvido em frente a lousa verde com fórmulas de Matemática e Física',
     formatSummary: '110h de videoaulas · 800 questões',
     workloadLabel: 'Acesso por 12 meses + monitoria',
     pricePix: 189,
@@ -178,8 +181,9 @@ export const PRODUCTS: ProductItem[] = [
       'Metodologia estrutural passo a passo, 30 redações comentadas parágrafo por parágrafo e banco de repertórios versáteis.',
     fullDescription:
       'Domine o texto dissertativo-argumentativo com clareza técnica. Você recebe aulas explicativas sobre cada uma das 5 competências da banca, além de apostila com conectivos, projetos de texto e propostas de intervenção completas.',
-    imageUrl: './images/product_redacao_nota1000_1797255919559.jpg',
-    imageAlt: 'Caderno estruturado de redação, fichas de repertório e caneta sobre mesa clara',
+    imageUrl: './images/garota_praca_skate_1962x1462.png',
+    imageAlt:
+      'Ilustração de estudante escrevendo no caderno em praça arborizada ao pôr do sol',
     formatSummary: '48 videoaulas · 30 modelos',
     workloadLabel: 'Inclui apostila de repertórios 2026',
     pricePix: 129,
@@ -218,8 +222,9 @@ export const PRODUCTS: ProductItem[] = [
       'Aprofundamento específico para provas discursivas e objetivas de Medicina, com fichas de revisão e videoaulas de alta densidade.',
     fullDescription:
       'Pensado para candidatos que buscam nota de corte elevada em Medicina e vestibulares paulistas ou estaduais. Une apostilas detalhadas, fichas de flashcards impressas em PDF e aulas de resolução de questões discursivas.',
-    imageUrl: './images/product_medicina_biologia_1797255918256.jpg',
-    imageAlt: 'Apostila de biologia e química, cartões de revisão e tablet com anatomia humana',
+    imageUrl: './images/med_enfermagem.png',
+    imageAlt:
+      'Ilustração de profissional de Medicina com jaleco e estetoscópio ao lado de profissional de Enfermagem sob céu ao pôr do sol',
     formatSummary: '92h de aulas · 180 flashcards',
     workloadLabel: 'Apostilas de discursivas incluídas',
     pricePix: 219,

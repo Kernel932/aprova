@@ -6,17 +6,19 @@ export const Footer: React.FC = () => {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-[#D9D3CC]/15">
           <div className="md:col-span-5">
-            <span className="font-display text-xl font-extrabold tracking-tight text-[#FF8C12]">
+            <span className="font-display text-2xl font-extrabold uppercase tracking-tight text-[#FF8C12]">
               APROVA
             </span>
             <p className="text-sm text-[#D9D3CC]/75 leading-relaxed mt-3 max-w-sm">
-              Material didático esquematizado e aulas explicativas focadas em resultados reais no
-              ENEM, Medicina e principais vestibulares do país.
+              Curso gamificado com material didático esquematizado e aulas explicativas focadas em
+              resultados reais no ENEM, Medicina e principais vestibulares do país.
             </p>
           </div>
 
           <div className="md:col-span-3">
-            <h3 className="font-display text-sm font-bold text-[#D9D3CC] mb-3">Navegação</h3>
+            <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#D9D3CC] mb-3">
+              Navegação
+            </h3>
             <ul className="space-y-2 text-sm text-[#D9D3CC]/80">
               <li>
                 <a href="#catalogo" className="hover:text-[#FF8C12] transition-colors">
@@ -42,7 +44,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="md:col-span-4">
-            <h3 className="font-display text-sm font-bold text-[#D9D3CC] mb-3">
+            <h3 className="font-display text-sm font-bold uppercase tracking-wider text-[#D9D3CC] mb-3">
               Atendimento ao Aluno
             </h3>
             <p className="text-sm text-[#D9D3CC]/80">atendimento@aprovaeducacao.com.br</p>

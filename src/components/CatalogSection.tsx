@@ -16,28 +16,28 @@ const formatBRL = (value: number) =>
 const CustomWorkbookCover: React.FC = () => (
   <div className="w-full h-full bg-[#2B1C33] p-6 flex flex-col justify-between text-[#D9D3CC] relative overflow-hidden select-none border-b md:border-b-0 md:border-r border-[#D9D3CC]/15">
     <div
-      className="absolute -right-10 -bottom-10 w-44 h-44 rounded-full border border-[#D9D3CC]/15"
+      className="absolute -right-10 -bottom-10 w-44 h-44 rounded-full border border-[#D9D3CC]/10"
       aria-hidden="true"
     />
     <div
-      className="absolute -right-4 -bottom-4 w-28 h-28 rounded-full border border-[#FF8C12]/60"
+      className="absolute -right-4 -bottom-4 w-28 h-28 rounded-full border border-[#FF8C12]/30"
       aria-hidden="true"
     />
     <div className="flex items-center justify-between text-[11px] font-mono text-[#D9D3CC]/75">
-      <span>APROVA · EDIÇÃO 2026</span>
-      <span>1.500 ITENS</span>
+      <span>APROVA · TEMPORADA 2026</span>
+      <span className="text-[#FF8C12]">1.500 ITENS</span>
     </div>
     <div>
-      <p className="text-xs font-semibold text-[#FF8C12] mb-1.5">
+      <p className="text-xs font-bold text-[#FF8C12] mb-1.5">
         ENEM, FUVEST &amp; UNICAMP
       </p>
-      <h4 className="font-display text-2xl font-bold leading-tight tracking-tight text-[#D9D3CC]">
+      <h4 className="font-display text-3xl font-extrabold leading-[1.02] tracking-tight text-[#D9D3CC]">
         Caderno de Questões Comentadas
       </h4>
     </div>
-    <div className="pt-3 border-t border-[#D9D3CC]/20 flex items-center justify-between text-xs text-[#D9D3CC]/80">
-      <span>Gabarito passo a passo</span>
-      <span className="font-mono text-[#FF8C12]">620 PÁG.</span>
+    <div className="pt-3 border-t border-[#D9D3CC]/15 flex items-center justify-between text-xs text-[#D9D3CC]/80">
+      <span>Gabarito passo a passo · XP por desafio</span>
+      <span className="font-mono font-bold text-[#FF8C12]">620 PÁG.</span>
     </div>
   </div>
 );
@@ -74,7 +74,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
 
   return (
     <article
-      className={`group bg-[#2B1C33] text-[#D9D3CC] border border-[#2B1C33] rounded-2xl overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg ${
+      className={`group bg-[#2B1C33] text-[#D9D3CC] border border-[#2B1C33]/15 rounded-2xl overflow-hidden transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg ${
         featuredHorizontal ? 'grid grid-cols-1 md:grid-cols-12' : 'flex flex-col'
       } ${wideSpanClass}`}
     >
@@ -95,14 +95,14 @@ const ProductCard: React.FC<ProductCardProps> = ({
             alt={product.imageAlt}
             referrerPolicy="no-referrer"
             onError={() => setImgFailed(true)}
-            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           />
         ) : product.id === 'caderno-questoes-comentadas' ? (
           <CustomWorkbookCover />
         ) : (
           <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-[#2B1C33] text-[#D9D3CC]">
             <BookOpen className="w-9 h-9 text-[#FF8C12] mb-2" />
-            <span className="font-display font-bold text-base text-center text-[#D9D3CC]">
+            <span className="font-display font-bold text-lg text-center text-[#D9D3CC]">
               {product.title}
             </span>
           </div>
@@ -118,14 +118,14 @@ const ProductCard: React.FC<ProductCardProps> = ({
         <div>
           {/* Zero-pill unboxed metadata */}
           <div className="flex items-center gap-2 text-xs font-medium text-[#D9D3CC]/75 mb-2">
-            <span className="text-[#FF8C12] font-semibold">{product.categoryLabel}</span>
+            <span className="text-[#FF8C12] font-bold">{product.categoryLabel}</span>
             <span aria-hidden="true">·</span>
             <span>{product.examFocus}</span>
           </div>
 
           <h3
-            className={`font-display font-bold text-[#D9D3CC] leading-[1.15] tracking-tight mb-2.5 ${
-              featuredHorizontal ? 'text-2xl sm:text-[1.7rem]' : 'text-xl'
+            className={`font-display font-extrabold text-[#D9D3CC] leading-[1.06] tracking-tight mb-2.5 ${
+              featuredHorizontal ? 'text-2xl sm:text-3xl' : 'text-2xl'
             }`}
           >
             <button
@@ -143,7 +143,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
         </div>
 
         <div>
-          <div className="text-xs text-[#D9D3CC]/65 mb-4 pt-3 border-t border-[#D9D3CC]/15">
+          <div className="text-xs text-[#D9D3CC]/70 mb-4 pt-3 border-t border-[#D9D3CC]/15">
             <span>{product.formatSummary}</span>
           </div>
 
@@ -154,14 +154,14 @@ const ProductCard: React.FC<ProductCardProps> = ({
                   <span className="text-xs text-[#D9D3CC]/50 line-through tabular-nums">
                     {formatBRL(product.originalPrice)}
                   </span>
-                  <span className="text-xs font-semibold text-[#FF8C12] tabular-nums">
+                  <span className="text-xs font-bold text-[#FF8C12] tabular-nums">
                     {discountPercent}% off no Pix
                   </span>
                 </div>
-                <div className="font-display text-2xl sm:text-[1.75rem] font-bold text-[#D9D3CC] tabular-nums tracking-tight mt-0.5">
+                <div className="font-display text-3xl font-extrabold text-[#FF8C12] tabular-nums tracking-tight mt-0.5">
                   {formatBRL(product.pricePix)}
                 </div>
-                <p className="text-xs text-[#D9D3CC]/70 tabular-nums">
+                <p className="text-xs text-[#D9D3CC]/75 tabular-nums">
                   ou {product.installments}x de {formatBRL(installmentValue)} no cartão
                 </p>
               </div>
@@ -171,7 +171,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
               <button
                 type="button"
                 onClick={() => onSelect(product)}
-                className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 text-xs sm:text-sm font-semibold text-[#2B1C33] bg-[#D9D3CC] hover:bg-[#D9D3CC]/90 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 text-xs sm:text-sm font-semibold text-[#D9D3CC] bg-transparent hover:bg-[#D9D3CC]/10 border border-[#D9D3CC]/25 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
                 <Eye className="w-4 h-4 shrink-0" aria-hidden="true" />
                 <span>Ver amostra</span>
@@ -244,20 +244,20 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
     activeFilter === 'all' && searchQuery.trim() === '' && sortBy === 'popular';
 
   return (
-    <section id="catalogo" className="py-16 lg:py-22 bg-[#D9D3CC] border-b border-[#2B1C33]/15">
+    <section id="catalogo" className="py-16 lg:py-22 bg-[#D9D3CC] text-[#2B1C33] border-b border-[#2B1C33]/15">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
         {/* Asymmetric Header */}
         <div className="grid grid-cols-1 lg:grid-cols-12 items-end gap-6 mb-10">
           <div className="lg:col-span-7">
             <p className="text-xs font-bold text-[#2B1C33] underline decoration-[#FF8C12] decoration-2 underline-offset-4 mb-3">
-              Catálogo de Materiais e Cursos
+              Trilhas, Missões e Materiais
             </p>
-            <h2 className="font-display text-3xl sm:text-5xl font-bold text-[#2B1C33] leading-[1.06] tracking-[-0.02em] text-balance">
-              Escolha o material ideal para sua meta de aprovação
+            <h2 className="font-display text-4xl sm:text-5xl font-extrabold text-[#2B1C33] leading-[1.02] tracking-[-0.015em] text-balance">
+              Escolha a trilha ideal para sua meta de aprovação
             </h2>
           </div>
           <p className="lg:col-span-4 lg:col-start-9 text-xs sm:text-sm text-[#2B1C33]/80 leading-relaxed">
-            Atualização garantida para os editais de 2026 com acesso imediato após a inscrição.
+            Cada pacote desbloqueia apostilas em PDF, aulas objetivas e sistema de missões com XP.
           </p>
         </div>
 
@@ -266,7 +266,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
           <div
             role="tablist"
             aria-label="Filtrar materiais por categoria"
-            className="flex flex-wrap items-center gap-1.5 p-1 bg-[#2B1C33]/10 rounded-xl w-fit"
+            className="flex flex-wrap items-center gap-1.5 p-1 bg-[#2B1C33]/5 border border-[#2B1C33]/15 rounded-xl w-fit"
           >
             {filterTabs.map((tab) => {
               const active = activeFilter === tab.id;
@@ -279,8 +279,8 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
                   onClick={() => setActiveFilter(tab.id)}
                   className={`px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     active
-                      ? 'bg-[#2B1C33] text-[#FF8C12] shadow-xs'
-                      : 'text-[#2B1C33]/80 hover:text-[#2B1C33]'
+                      ? 'bg-[#2B1C33] text-[#FF8C12] font-bold'
+                      : 'text-[#2B1C33]/75 hover:text-[#2B1C33]'
                   }`}
                 >
                   {tab.label}
@@ -292,7 +292,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
             <div className="relative">
               <Search
-                className="w-4 h-4 text-[#2B1C33]/55 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
+                className="w-4 h-4 text-[#2B1C33]/50 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
                 aria-hidden="true"
               />
               <input
@@ -343,8 +343,8 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({
             })}
           </div>
         ) : (
-          <div className="bg-[#2B1C33] text-[#D9D3CC] border border-[#2B1C33] rounded-2xl p-10 text-center">
-            <p className="font-display font-bold text-xl text-[#D9D3CC]">
+          <div className="bg-[#2B1C33] text-[#D9D3CC] rounded-2xl p-10 text-center">
+            <p className="font-display font-bold text-2xl text-[#D9D3CC]">
               Nenhum material encontrado para &ldquo;{searchQuery}&rdquo;
             </p>
             <p className="text-xs sm:text-sm text-[#D9D3CC]/75 mt-1.5 mb-5">

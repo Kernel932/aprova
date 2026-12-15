@@ -139,12 +139,12 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-5 right-5 z-40 bg-[#2B1C33] text-[#D9D3CC] px-4 py-3 rounded-xl shadow-lg border border-[#FF8C12]/40 flex items-center gap-3 max-w-sm"
+          className="fixed bottom-5 right-5 z-40 bg-[#2B1C33] text-[#D9D3CC] px-4 py-3 rounded-xl shadow-lg border border-[#D9D3CC]/15 flex items-center gap-3 max-w-sm"
         >
           <CheckCircle2 className="w-4 h-4 text-[#FF8C12] shrink-0" aria-hidden="true" />
           <div className="text-xs leading-snug flex-1 min-w-0">
             <p className="font-semibold truncate text-[#D9D3CC]">{toastProduct}</p>
-            <p className="text-[#D9D3CC]/80">Adicionado à sacola</p>
+            <p className="text-[#D9D3CC]/75">Adicionado à sacola</p>
           </div>
           <button
             type="button"
@@ -152,7 +152,7 @@ export default function App() {
               setToastProduct(null);
               setCartOpen(true);
             }}
-            className="text-xs font-semibold text-[#FF8C12] underline underline-offset-2 hover:text-[#D9D3CC] whitespace-nowrap shrink-0 cursor-pointer"
+            className="text-xs font-bold text-[#FF8C12] underline underline-offset-2 hover:text-[#D9D3CC] whitespace-nowrap shrink-0 cursor-pointer"
           >
             Ver sacola
           </button>
